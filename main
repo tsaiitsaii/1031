@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>電商 AI 導入五步驟</title>
+    <!-- 載入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 使用 Inter 字體 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* 應用字體 */
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen p-8 md:p-12">
+    <div class="container mx-auto">
+        
+        <!-- 標題 -->
+        <h1 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">
+            電商 AI 導入五步驟
+        </h1>
+
+        <!-- 卡片容器 (使用 Grid 佈局) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 md:gap-8">
+
+            <!-- 步驟一: 需求分析 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm font-semibold text-blue-600 bg-blue-100 px-3 py-1 rounded-full">步驟 1</span>
+                        <span class="text-4xl font-bold text-blue-200">01</span>
+                    </div>
+                    <h2 class="text-xl font-bold text-gray-900 mb-3">需求分析</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        明確定義導入 AI 的業務目標與痛點。例如：提升客單價、降低客服成本、或優化庫存管理。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 步驟二: 可行性評估 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm font-semibold text-green-600 bg-green-100 px-3 py-1 rounded-full">步驟 2</span>
+                        <span class="text-4xl font-bold text-green-200">02</span>
+                    </div>
+                    <h2 class="text-xl font-bold text-gray-900 mb-3">可行性評估</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        評估數據完整性、技術成熟度、預算與資源。分析潛在的 ROI（投資回報率）與風險。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 步驟三: 系統建置 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm font-semibold text-purple-600 bg-purple-100 px-3 py-1 rounded-full">步驟 3</span>
+                        <span class="text-4xl font-bold text-purple-200">03</span>
+                    </div>
+                    <h2 class="text-xl font-bold text-gray-900 mb-3">系統建置</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        選擇適合的 AI 模型（自研或第三方服務），進行數據清理、模型訓練、並開發應用程式介面 (API)。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 步驟四: 導入整合 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm font-semibold text-yellow-600 bg-yellow-100 px-3 py-1 rounded-full">步驟 4</span>
+                        <span class="text-4xl font-bold text-yellow-200">04</span>
+                    </div>
+                    <h2 class="text-xl font-bold text-gray-900 mb-3">導入整合</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        將 AI 系統與現有的電商平台（如 CRM, ERP, 網站前台）對接。進行 A/B 測試，確保系統穩定。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 步驟五: 維運改善 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm font-semibold text-red-600 bg-red-100 px-3 py-1 rounded-full">步驟 5</span>
+                        <span class="text-4xl font-bold text-red-200">05</span>
+                    </div>
+                    <h2 class="text-xl font-bold text-gray-900 mb-3">維運改善</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        持續監控 AI 模型表現，收集用戶反饋。根據數據變化，定期重新訓練與優化模型，迭代改進。
+                    </p>
+                </div>
+            </div>
+
+        </div> <!-- /grid container -->
+
+    </div> <!-- /container -->
+</body>
+</html>
